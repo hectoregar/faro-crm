@@ -1,0 +1,10 @@
+[{id: "5e185b7c-be7d-4642-9812-cafb17a454dd", nit: "9001", nombre: "Distribuidora de Huevos",…},…]
+0
+: 
+{id: "5e185b7c-be7d-4642-9812-cafb17a454dd", nit: "9001", nombre: "Distribuidora de Huevos",…}
+1
+: 
+{id: "0aee24e4-805f-42f9-9fdd-f15e4a0a69d8", nit: "9002", nombre: "Distribuidora Heno",…}
+2
+: 
+{id: "bd84508f-ae27-4e28-a6bc-ed8da3606573", nit: "9003", nombre: "Agropecuaria Garcia",…}

@@ -1,0 +1,23 @@
+.bienvenida-contenedor {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.bienvenida-imagen {
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.bienvenida-boton {
+  margin-top: 24px;
+  min-width: 260px;
+  padding: 14px 34px;
+  font-size: 30px;
+  font-weight: 900;
+}

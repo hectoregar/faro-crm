@@ -1,0 +1,23 @@
+export const CARGOS = [
+  "Seleccione un cargo...",
+  "Gerente Comercial",
+  "Director Comercial",
+  "Coordinador Comercial",
+  "Ejecutivo de Cuentas",
+  "Asistente Comercial",
+  "Gerente de Ventas",
+  "Analista de Ventas",
+  "Supervisor de Ventas",
+  "Jefe de Operaciones",
+  "Gerente de Operaciones",
+  "Coordinador de Operaciones",
+  "Ingeniero de Ventas",
+  "Ingeniero de Proyectos",
+  "Ingeniero Industrial",
+  "Supervisor Industrial",
+  "Jefe de Mantenimiento",
+  "Analista de Compras",
+  "Comprador",
+  "Administrativo",
+  "Auxiliar Administrativo"
+];

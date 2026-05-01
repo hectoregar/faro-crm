@@ -1,0 +1,113 @@
+:root{
+
+    --crm-primary:#0d6efd;
+    --crm-primary-hover:#0b5ed7;
+
+    --crm-success:#198754;
+    --crm-danger:#dc3545;
+    --crm-warning:#ffc107;
+
+    --crm-secondary:#6c757d;
+
+    --crm-bg:#f8f9fa;
+
+    --crm-radius:12px;
+
+}
+
+
+/* ---------- Encabezados ---------- */
+
+.crm-header{
+
+    margin-bottom:25px;
+
+}
+
+.crm-header h2{
+
+    color:rgb(5, 5, 173);
+
+    font-weight:700;
+
+    margin-bottom:4px;
+
+}
+
+.crm-header p{
+
+    color:var(--crm-secondary);
+
+    margin-bottom:0;
+
+}
+
+
+/* ---------- Separadores ---------- */
+
+.crm-divider{
+
+    margin:20px 0 30px 0;
+
+}
+
+
+/* ---------- Tarjetas ---------- */
+
+.crm-card{
+
+    border:none;
+
+    border-radius:var(--crm-radius);
+
+    transition:all .20s ease;
+
+}
+
+.crm-card:hover{
+
+    transform:translateY(-3px);
+
+}
+
+
+/* ---------- Botones ---------- */
+
+.crm-btn{
+
+    min-width:120px;
+
+    font-weight:600;
+
+    margin-top:20px;
+   
+    
+
+}
+
+
+/* ---------- Tablas ---------- */
+
+.crm-table{
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+}
+
+.crm-title{
+
+    font-size:1.5rem;
+
+    font-weight:700;
+
+    color:var(--crm-primary);
+
+}
+
+.crm-card-text{
+
+    min-height:55px;
+
+}

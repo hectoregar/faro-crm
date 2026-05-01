@@ -1,0 +1,58 @@
+[
+  {
+    "numeroCotizacion": "COT-001",
+    "clienteId": "5e185b7c-be7d-4642-9812-cafb17a454dd",
+    "comentario": "Prueba de seguimiento",
+    "estadoNuevo": "Pendiente",
+    "proximaGestion": "2026-05-29",
+    "fecha": "2026-05-30T01:58:43.844Z"
+  },
+  {
+    "numeroCotizacion": "COT-001",
+    "clienteId": "5e185b7c-be7d-4642-9812-cafb17a454dd",
+    "comentario": "prueba de seguimiento",
+    "estadoNuevo": "Pendiente",
+    "proximaGestion": "",
+    "fecha": "2026-05-30T02:56:27.232Z"
+  },
+  {
+    "numeroCotizacion": "GENERAL",
+    "clienteId": "5e185b7c-be7d-4642-9812-cafb17a454dd",
+    "comentario": "reprueba de prospecto sin nit",
+    "estadoNuevo": "Pendiente",
+    "proximaGestion": "",
+    "fecha": "2026-05-30T02:57:46.240Z"
+  },
+  {
+    "numeroCotizacion": "COT-001",
+    "clienteId": "5e185b7c-be7d-4642-9812-cafb17a454dd",
+    "comentario": "Llamar mañana",
+    "estadoNuevo": "En negociación",
+    "proximaGestion": "2026-03-04",
+    "fecha": "2026-06-03T11:31:32.745Z"
+  },
+  {
+    "numeroCotizacion": "COT-001",
+    "clienteId": "5e185b7c-be7d-4642-9812-cafb17a454dd",
+    "comentario": "prueba de campo",
+    "estadoNuevo": "En negociación",
+    "proximaGestion": "2026-06-04",
+    "fecha": "2026-06-03T11:33:36.177Z"
+  },
+  {
+    "numeroCotizacion": "COT-001",
+    "clienteId": "5e185b7c-be7d-4642-9812-cafb17a454dd",
+    "comentario": "Se hizo prueba de campo pendiente aprobación de junta",
+    "estadoNuevo": "En negociación",
+    "proximaGestion": "2026-06-09",
+    "fecha": "2026-06-08T22:47:09.850Z"
+  },
+  {
+    "numeroCotizacion": "GENERAL",
+    "clienteId": "bd84508f-ae27-4e28-a6bc-ed8da3606573",
+    "comentario": "Interesado en rolo pecuario y rastra",
+    "estadoNuevo": "Pendiente",
+    "proximaGestion": "2026-06-10",
+    "fecha": "2026-06-08T23:49:26.476Z"
+  }
+]
