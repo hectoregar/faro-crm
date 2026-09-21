@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Form, Button, Card, Alert } from "react-bootstrap";
 import { useNavigate } from "react-router-dom";
+import { login } from "../services/authService";
 
 
 function Login() {
@@ -16,55 +17,23 @@ function Login() {
   const [error, setError] =
     useState("");
 
-  const ingresar = () => {
+  const ingresar = async () => {
 
-    const usuarios =
-      JSON.parse(
-        localStorage.getItem(
-          "usuarios-prod"
-        )
-      ) || [];
+  const data = await login(usuario, password);
 
-    const usuarioEncontrado =
-      usuarios.find(
-        u =>
-          u.usuario === usuario &&
-          u.password === password
-      );
+  console.log("RESPUESTA LOGIN:", data);
+  console.log("TOKEN:", data.data.token);
 
-    if (!usuarioEncontrado) {
+  if (data.status === "success") {
+      localStorage.setItem("token", data.data.token);
+      localStorage.setItem("usuario-logueado", JSON.stringify(data.data));
 
-      setError(
-        "Usuario o contraseña incorrectos"
-      );
-
-      return;
-
-    }
-
-    console.log("LOGIN OK");
-    console.log(usuarioEncontrado);
-
-    setError("");
-
-    localStorage.setItem(
-      "usuario-logueado",
-      JSON.stringify(
-        usuarioEncontrado
-      )
-    );
-
-    console.log(
-  "LOGIN CORRECTO"
-);
-
-console.log(
-  usuarioEncontrado
-);
- 
-window.location.href = "/bienvenida";
-
-  };
+      window.location.href = "/bienvenida";
+  }
+  else {
+    setError(data.message);
+  }
+};
 
   return (
 
